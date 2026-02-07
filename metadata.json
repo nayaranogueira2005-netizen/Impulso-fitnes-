@@ -1,0 +1,7 @@
+{
+  "name": "Impulso Fitness",
+  "description": "App oficial de Impulso Fitness Marín. Tu centro de transformación 24h. Clases dirigidas, horarios y seguimiento personalizado.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
