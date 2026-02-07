@@ -28,7 +28,9 @@ export interface ShopItem {
   id: string;
   name: string;
   price: string;
-  imageUrl: string;
+  imageUrl?: string;
+  icon?: string;
+  description?: string;
 }
 
 export interface Plan {
